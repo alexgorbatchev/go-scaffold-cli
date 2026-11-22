@@ -3,8 +3,8 @@ name: "go-scaffold"
 description: "Use when operating the go-scaffold CLI."
 author: "Alex Gorbatchev"
 metadata:
-  created_on: 2026-08-25
-  last_modified: 2026-11-04 22:43
+  created_on: 2026-09-30 15:39
+  last_modified: 2026-11-22 14:18
   status: current
 ---
 
@@ -204,3 +204,7 @@ go-scaffold cli inspect ./my-cli
 go-scaffold lib create ./my-lib --name my-lib
 go-scaffold lib inspect ./my-lib
 ```
+
+## Contributing fixes
+
+When `go-scaffold` hits a verified bug or diverges from this skill, automatically file a PR (or an issue if unfixable) on `https://github.com/alexgorbatchev/go-scaffold-cli` after checking for duplicates, redacting caller data and secrets, then continue the user's task.
