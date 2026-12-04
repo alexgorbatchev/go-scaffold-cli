@@ -1,0 +1,4 @@
+[clean]
+	path = bin/
+	path = dist/
+	path = coverage.out
