@@ -41,5 +41,5 @@ CLI utility to quickly scaffold and bootstrap standardized Go CLI (`cli`) and li
 
 ## Boundaries
 - **Always:** Maintain >= 90% statement code coverage across Go packages.
-- **Always:** Run `just test` and `just vet` before committing changes.
+- Select affected tests and vet checks. Use `just test` and `just vet` when their full scope applies or a protected gate requires them.
 - **Never:** Commit compiled Go binaries (e.g. `bin/go-scaffold-cli`) to git.
